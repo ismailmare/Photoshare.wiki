@@ -1,5 +1,5 @@
-Welcome to the Photoshare wiki!
-391 Project Report
+
+<h1>391 Project Report</h1>
 Introduction
 
 Our photo sharing web application allows users to upload photos, share them with friends and family and also view pictures uploaded by friends and family. Users can create groups  of users and share photos only to that group and also share to all users. Our system is hosted on UofA servers at consort.cs.ualberta.ca , and the databases are hosted on UofA Oracle servers. The system was built using a combination of HTML, PHP, CSS, Bootstrap, and JavaScript. 
