@@ -6,7 +6,7 @@ Our photo sharing web application allows users to upload photos, share them with
 
  
 
-General Files
+<h2>General Files</h2>
 
     	index.php: Opens login/signup.php webpage if their designated links are clicked. Contains the webapp logo and signup and login buttons. This is the first file to be called when starting the cliet at consort.cs.ualberta.ca/~<ccid>. This page has two buttons that redirect the user to login.php, or signup.php. Checks if there is an active session meaning there is a user still logged in. If this is the case the user is redirected immidiadtly to profile.php. This file displays the user.
 
@@ -17,7 +17,7 @@ profile.php: Called after a user logs in or signs up. Displays some information 
 function.php: Functions necessary for string sanitizing, and creating and destroying sessions.
 
 
-Database Connection Files:
+<h2>Database Connection Files:</h2>
 	
 db.php: File that holds classes and methods for connecting to the database. From this file we can make a connection, and execute commands. The executecommand function will take an sql query after a connection is made and queries the database, and returns the array of results.
 
@@ -34,7 +34,7 @@ bgimage.jpg: Background picture for website
 logo.png: Photoshare logo in blue
 logored.png: Photoshare logo in red
 	
-Usermanagement Module (/usermanagement directory):
+<h2>Usermanagement Module (/usermanagement directory):</h2>
 
 This module allows your clients to register an account by providing required information, including a unique user name, password, first name, last name, address, email, and phone number, and to log in as a registered user to perform various tasks.
 
@@ -59,22 +59,22 @@ This file is called if the user clicks logout. Destroys the session, and logs th
 
 
 
-Data Analysis Module (/admin directory):
+<h2>Data Analysis Module (/admin directory):</h2>
 
    	 admin.php:
 	
 
 
-Searching Module (/search directory):
+<h2>Searching Module (/search directory):</h2>
 
-Uploading Module( /upload directory):
+<h2>Uploading Module( /upload directory):</h2>
 uploadForm.php
 
-Security Module:
+<h2>Security Module:</h2>
 One cannot login into the system without providing a valid user name and password.
 
 
-Display Module:
+<h2>Display Module:</h2>
 
 
    
